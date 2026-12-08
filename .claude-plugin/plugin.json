@@ -1,0 +1,20 @@
+{
+  "name": "learning-journal",
+  "version": "0.1.0",
+  "description": "Turn messy daily learning notes into clean journal entries in your Notion, with spaced revision reminders in your Calendar, quick quizzes and weekly summaries.",
+  "author": {
+    "name": "Manshi Dwivedi"
+  },
+  "homepage": "https://github.com/Manshi-12/learning-journal",
+  "repository": "https://github.com/Manshi-12/learning-journal",
+  "privacyPolicyUrl": "https://github.com/Manshi-12/learning-journal/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "study",
+    "spaced-repetition",
+    "notion",
+    "calendar",
+    "journal"
+  ]
+}

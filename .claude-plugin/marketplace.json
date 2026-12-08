@@ -1,0 +1,15 @@
+{
+  "name": "manshi-learning-journal",
+  "description": "Install learning-journal by Manshi Dwivedi: Turn messy daily learning notes into clean journal entries in your Notion, with spaced revision reminders in your Calendar, quick quizzes and weekly summaries.",
+  "owner": {
+    "name": "Manshi Dwivedi",
+    "url": "https://github.com/Manshi-12"
+  },
+  "plugins": [
+    {
+      "name": "learning-journal",
+      "source": "./",
+      "description": "Turn messy daily learning notes into clean journal entries in your Notion, with spaced revision reminders in your Calendar, quick quizzes and weekly summaries."
+    }
+  ]
+}
